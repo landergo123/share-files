@@ -12836,6 +12836,7 @@ payload:
   - '+.snapwebcams.com'
   - '+.sndcdn.com'
   - '+.snjulebu.com'
+  - '+.snkesports.com'
   - '+.snowcorp.com'
   - '+.snowmiku.com'
   - '+.sobees.com'
