@@ -2717,6 +2717,7 @@ payload:
   - '+.aliasvisualizationstudio.com'
   - '+.aliaswavefront.com'
   - '+.alibabacloud.com'
+  - '+.alibabacloudsso.com'
   - '+.alicloud.com'
   - '+.alienware.com'
   - '+.alive-project.com'
