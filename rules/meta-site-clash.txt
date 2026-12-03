@@ -1,6 +1,7 @@
 payload:
   - '+.meta.ai'
   - '+.muse.ai'
+  - '+.vibes.ai'
   - '+.facebook.br'
   - '+.buck.build'
   - '+.facebook.ca'
@@ -366,6 +367,8 @@ payload:
   - '+.messenger.com'
   - '+.messengerdevelopers.com'
   - '+.meta.com'
+  - '+.ai.meta.com'
+  - '+.aidemos.meta.com'
   - '+.metaaiusercontent.com'
   - '+.metaaivm.com'
   - '+.metacritic.com'
