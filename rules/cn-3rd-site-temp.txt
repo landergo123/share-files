@@ -253,6 +253,7 @@ bilivideo.cn
 biomart.cn
 bisheng.cn
 bishengcompiler.cn
+mtr.bj.cn
 bjctyiptv.cn
 bkchina.cn
 bohe.cn
@@ -521,6 +522,7 @@ dicos.com.cn
 diditaxi.com.cn
 dnspod.com.cn
 dnsv1.com.cn
+dongguantong.com.cn
 drcnet.com.cn
 dtsbc.com.cn
 duiba.com.cn
@@ -591,6 +593,7 @@ huawei.com.cn
 hupun.com.cn
 hx168.com.cn
 hxb.com.cn
+hzmetro.com.cn
 i618.com.cn
 ibytepluses.com.cn
 iceo.com.cn
@@ -645,6 +648,7 @@ midea.com.cn
 mlzt.com.cn
 modex.com.cn
 msjyfund.com.cn
+mtrsz.com.cn
 myhwclouds.com.cn
 mypaas.com.cn
 nbd.com.cn
@@ -692,6 +696,7 @@ seeed.com.cn
 seeedstudio.com.cn
 sf-tech.com.cn
 sgcc.com.cn
+shanghaipass.com.cn
 shopoppo.com.cn
 sinopecnews.com.cn
 sogou.com.cn
@@ -779,6 +784,7 @@ xiaomidns.com.cn
 xiaomiinc.com.cn
 xinminweekly.com.cn
 xkb.com.cn
+xmgdjt.com.cn
 xuexi365.com.cn
 xyzq.com.cn
 ydsc.com.cn
@@ -863,6 +869,7 @@ cugbonline.cn
 cunchuhulian-ln.cn
 cup62.cn
 cxzx10086.cn
+cyctapp.cn
 cyzone.cn
 cza84.cn
 dahe.cn
@@ -1022,6 +1029,7 @@ gxtv.cn
 gzctyiptv.cn
 gzmtr.cn
 gzurl.cn
+gzyctyxgs.cn
 hacl.cn
 hammi.cn
 hangzhouyq.cn
@@ -1088,6 +1096,7 @@ hweventgrid.cn
 hwht.cn
 hxzq.cn
 hytung.cn
+hzmetro.cn
 i2oo.cn
 i4.cn
 iachina.cn
@@ -1328,6 +1337,7 @@ testjrzk.net.cn
 tigeek.net.cn
 umetrip.net.cn
 wanji.net.cn
+xmgdjt.net.cn
 yihaikerry.net.cn
 yto.net.cn
 yto56.net.cn
@@ -1767,6 +1777,7 @@ xunfei.cn
 xxcb.cn
 xyf61.cn
 y43f6.cn
+yangct.cn
 yangshipin.cn
 ydsys.cn
 yidianliulan.cn
@@ -2175,6 +2186,7 @@ cps.360buy.com
 9553.com
 95598pay.com
 95ykf.com
+96225.com
 9718.com
 97ting.com
 99166.com
@@ -3312,6 +3324,7 @@ cxmt.com
 cy.com
 cyagen.com
 cybtc.com
+cyctapp.com
 cyol.com
 cyts.com
 cztv.com
@@ -3860,6 +3873,7 @@ fymallqa7.com
 fymallqa9.com
 fzaqjy.com
 fzfinancing.com
+fzmtr.com
 fzwqq.com
 gaapqcloud.com
 gaishitongshu.com
@@ -4011,6 +4025,7 @@ gzmtr.com
 gzmtrticket.com
 gztv.com
 gzwanju.com
+gzyct.com
 gzyowin.com
 h2os.com
 h3c.com
@@ -4126,6 +4141,7 @@ hkmanga.com
 hktheone.com
 hlgdata.com
 hlzqgs.com
+hmhpay.com
 hn-cbec.com
 hnacargo.com
 hnair.com
@@ -4258,6 +4274,8 @@ hydun.com
 hypercachenet.com
 hypercachenode.com
 hzchengdun.com
+hzmetro.com
+i-amtr.com
 i360mall.com
 i3839.com
 i8tq.com
@@ -6096,6 +6114,7 @@ szbdyd.com
 szhdy.com
 szhk.com
 szlcsc.com
+szlhtram.com
 sznews.com
 szpgm.com
 szzfgjj.com
@@ -6994,7 +7013,9 @@ xjoycity.com
 xkw.com
 xmcdn.com
 xmcimg.com
+xmecard.com
 xmhouse.com
+xn--ces58mzziik1c.com
 xnpic.com
 xopenbeta.com
 xoyo.com
@@ -7801,6 +7822,7 @@ feishu-boe.net
 feishu-pre.net
 feishuapp-cdn.net
 fengniaojipei.net
+fmetro.net
 fnnas.net
 fnos.net
 fqjob.net
@@ -7845,6 +7867,7 @@ hwad.net
 hwclouds-dns.net
 hzchengdun.net
 hzman.net
+hzmetro.net
 idazhe.net
 iesdouyin.net
 ieshuodong.net
@@ -8143,6 +8166,7 @@ xiberia.net
 xiguashipin.net
 xiguavideo.net
 xiziwang.net
+xmgdjt.net
 time.xtracloud.net
 xuexi365.net
 xxsy.net
@@ -8462,7 +8486,6 @@ allday.work
 c-t.work
 mcbaas.work
 wsjqnmmrmv.world
-xihuan
 cheng.xin
 dingding.xin
 gongyi.xin
