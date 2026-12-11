@@ -2,8 +2,6 @@ uoj.ac
 daogou.ai
 doctoryou.ai
 dui.ai
-qwen.ai
-qwenlm.ai
 shengyi.ai
 tidb.ai
 tmjl.ai
@@ -1453,6 +1451,9 @@ qpic.cn
 qqmra.cn
 qstheory.cn
 qtfm.cn
+ad.qtfm.cn
+ad-cdn.qtfm.cn
+adlaunch.qtfm.cn
 qtlcdn.cn
 qtyy.cn
 quark.cn
@@ -5676,6 +5677,7 @@ qingjiansoft.com
 qinglue.com
 qingsongchou.com
 qingstor.com
+qingtingfm.com
 qingtingtrip.com
 qingzhouip.com
 qiniu.com
@@ -7456,6 +7458,9 @@ tiktokw.eu
 douban.fm
 lizhi.fm
 qingting.fm
+ad.qingting.fm
+ad-cdn.qingting.fm
+adlaunch.qingting.fm
 xiami.fm
 ctexcel.fr
 ac.fun
