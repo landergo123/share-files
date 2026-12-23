@@ -98,6 +98,7 @@ jetbrains.ai
 jiuse.ai
 karechat.ai
 kimi.ai
+kling.ai
 leonardo.ai
 lmarena.ai
 lmstudio.ai
@@ -228,6 +229,7 @@ jav.app
 karing.app
 koshelek.app
 libsolutions.app
+lovable.app
 lovina.app
 meawallet.app
 netlify.app
@@ -252,6 +254,7 @@ singlelogin.app
 solidifi.app
 ss7.app
 tokenplus.app
+v0.app
 vanadium.app
 vercel.app
 vkclips.app
@@ -3011,6 +3014,7 @@ arabnek.com
 arabxn.com
 arabysexy.com
 arcadewank.com
+arcane.com
 arcgis.com
 arcgisonline.com
 architectural-cadcam.com
@@ -3428,6 +3432,7 @@ banana-vpn.com
 banatfun.com
 bandag.com
 bandcamp.com
+bandletale.com
 bandpage.com
 bandwagonhost.com
 bang-dream.com
@@ -3505,6 +3510,7 @@ bdsmstreak.com
 bdsmtubexxx.com
 bearteach.com
 beascoremodel.com
+beastgames.com
 beastiegals.com
 beastysexlinks.com
 beastythumbs.com
@@ -4998,6 +5004,7 @@ comodoca4.com
 comparitech.com
 compass-system.com
 compass-systems.com
+competetft.com
 compileheart.com
 computingreviews.com
 apple.comscoreresearch.com
@@ -6003,6 +6010,7 @@ embedly.com
 ember3dp.com
 emberprinter.com
 emc.com
+emea-competitiveops.com
 emerald.com
 emergingsolutions.com
 empflix.com
@@ -6554,6 +6562,7 @@ feacbook.com
 feacbooke.com
 feacebook.com
 feanonlinear.com
+feastables.com
 featurecam.com
 fecbbok.com
 fecbooc.com
@@ -7467,6 +7476,7 @@ gopayments.com
 gopetition.com
 gopivotal.com
 goporngate.com
+goqsystem.com
 goragay.com
 gordonmoore.com
 goreforum.com
@@ -7786,6 +7796,7 @@ herringnetwork.com
 hetzner.com
 hexatronik.com
 hexieshe.com
+hextechmayhem.com
 heydoga.com
 heydouga.com
 heyuedi.com
@@ -9277,6 +9288,7 @@ lordofultima.com
 lostbetsgames.com
 lotcrap.com
 louisvuitton.com
+lovableproject.com
 love4porn.com
 loveamateurfacials.com
 loveavvip.com
@@ -9307,6 +9319,7 @@ lubetube.com
 lucasentertainment.com
 lucasfilm.com
 ludepress.com
+lunchly.com
 lunchwithpype.com
 lupoporno.com
 lushstories.com
@@ -10024,6 +10037,8 @@ mpnevolution.com
 mpweekly.com
 mql5.com
 mrbdsm.com
+mrbeastburger.com
+mrbeastjobs.com
 mrchewsasianbeaver.com
 mrcong.com
 mrdeepfakes.com
@@ -11309,6 +11324,8 @@ playpcesor.com
 playporngame.com
 playporngames.com
 playpornogames.com
+playriftbound.com
+playruneterra.com
 playsexygame.com
 playshowtv.com
 playstation.com
@@ -12044,10 +12061,14 @@ ricefever.com
 ridepenguin.com
 riot.com
 riot-games.com
+riotcdn.com
+riotesports.com
+riotesportsdata.com
 riotforgegames.com
 riotgames.com
 riotpin.com
 riotpoints.com
+riotsports.com
 ripple.com
 risextube.com
 rixcloud.com
@@ -12442,6 +12463,7 @@ sfshibao.com
 sfunpay.com
 sh-xuxingda.com
 shadbase.com
+shadcn.com
 shadeyouvpn.com
 shadowcomplex.com
 shadowlaunch.com
@@ -12722,6 +12744,7 @@ solveforx.com
 somee.com
 sonemic.com
 songjianjun.com
+songofnunu.com
 sonorousporn.com
 sony.com
 sony-africa.com
@@ -13164,6 +13187,7 @@ tbank-online.com
 tdesktop.com
 teacherfucksteens.com
 teachmyass.com
+teamfighttactics.com
 teamneedforspeed.com
 teamskeet.com
 teamspeak.com
@@ -13208,6 +13232,7 @@ telerik.com
 telesell.com
 tellapart.com
 tellmewhygame.com
+tellstones.com
 templatemonster.com
 temu.com
 tenbyfotolia.com
@@ -13313,9 +13338,11 @@ thelancet.com
 theleakbay.com
 thelegendarystarfy.com
 thelittleslush.com
+themageseeker.com
 themarvelexperiencetour.com
 themathsfactor.com
 themilfmovies.com
+themostdangerousgames.com
 thenationalpulse.com
 thenewgirlspooping.com
 thenewporn.com
@@ -13931,6 +13958,7 @@ uxthemes.com
 uyghurtribunal.com
 uymaarip.com
 v-av.com
+v0.com
 v2ex.com
 v2ph.com
 v2ray.com
@@ -13941,6 +13969,7 @@ vaginal-ultrasound.com
 vagrantcloud.com
 vagrantup.com
 valeursactuelles.com
+valorantesports.com
 valorinveste.com
 valoryirene.com
 value-domain.com
@@ -13982,7 +14011,9 @@ ventureswell.com
 veporn.com
 vercel.com
 vercel-dns.com
+vercel-insights.com
 vercel-status.com
+vercel-storage.com
 verily.com
 verilylifesciences.com
 verilystudyhub.com
@@ -14461,6 +14492,7 @@ wikiwand.com
 wildcamporn.com
 wildfanny.com
 wildfreevideos.com
+wildriftesports.com
 wildxxxhardcore.com
 wiley.com
 casino.williamhill.com
@@ -15559,6 +15591,7 @@ intel.dev
 jetbrains.dev
 kiro.dev
 librewolf.dev
+lovable.dev
 mdn.dev
 mdnplay.dev
 mdnyalp.dev
@@ -15587,9 +15620,11 @@ termux.dev
 tfhub.dev
 tg.dev
 tryai.dev
+turborepo.dev
 demo.unlock-music.dev
 sbti.unun.dev
 usercontent.dev
+v0.dev
 v8.dev
 vercel.dev
 viet69.dev
@@ -17492,7 +17527,9 @@ rea.io
 readthedocs.io
 redis.io
 zdnet.redvideo.io
+rgmerch.io
 rgpub.io
+riotgames.io
 saasexch.io
 scramble.io
 selectel.io
@@ -17860,6 +17897,7 @@ fukuokabank.co.jp
 gettyimages.co.jp
 gmo-rast.co.jp
 google.co.jp
+goq.co.jp
 gunmabank.co.jp
 higobank.co.jp
 hikosen.co.jp
@@ -18391,6 +18429,7 @@ o2action.co.kr
 ootbstudio.co.kr
 pinterest.co.kr
 qualcomm.co.kr
+riot-store.co.kr
 riotgames.co.kr
 sandisk.co.kr
 sena.co.kr
@@ -20679,6 +20718,7 @@ rapefilms.net
 rayark.net
 rb.net
 rbxinfra.net
+rdatasrv.net
 realamericanstories.net
 reastatic.net
 recaptcha.net
@@ -21137,6 +21177,7 @@ mk.shrimpia.network
 stripe.network
 tracker.network
 wynd.network
+bolt.new
 claude.new
 compresspdf.new
 deck.new
@@ -21633,6 +21674,7 @@ baselinestudy.org
 basilisk-browser.org
 bdsmboard.org
 bdsmland.org
+beastphilanthropy.org
 beepool.org
 bfnn.org
 biblesforamerica.org
@@ -24752,6 +24794,7 @@ yandex.st
 discord.store
 glitchproductions.store
 mimei.store
+mrbeast.store
 nix.store
 svipshipin.store
 tgtime.store
@@ -25067,6 +25110,7 @@ soyinyj.top
 sxarab.top
 szexvideo.top
 tasexy.top
+volna.top
 xmbsyj.top
 xvideos-dl.top
 yinac5.top

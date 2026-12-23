@@ -60,6 +60,7 @@ techo.chat
 jike.city
 aliyundrive.cloud
 favonis.cloud
+flashcat.cloud
 jikeiot.cloud
 lazycat.cloud
 liblib.cloud
@@ -1048,6 +1049,7 @@ hiascend.cn
 hihonor.cn
 hikunpeng.cn
 hiu58.cn
+hivoice.cn
 hjfile.cn
 hmxs.cn
 hnr.cn
@@ -1803,6 +1805,7 @@ yuketang.cn
 yundaex.cn
 yunnan.cn
 yunpan.cn
+yunzhisheng.cn
 yximg.cn
 yyeshop.cn
 yysls.cn
@@ -3740,6 +3743,7 @@ findskill.com
 finzfin.com
 fixdown.com
 fjsen.com
+flashduty.com
 fliggy.com
 flxdns.com
 flycua.com
@@ -5149,6 +5153,7 @@ mi.com
 ad.mi.com
 c.mi.com
 sentry.d.mi.com
+mimo.mi.com
 mi-dun.com
 mi-fds.com
 mi-idc.com
@@ -5736,6 +5741,7 @@ hq-tracking.qq.com
 adfilter.imtt.qq.com
 isdspeed.qq.com
 kg.qq.com
+marvis.qq.com
 mdt.qq.com
 mpush.qq.com
 mtrace.qq.com
@@ -6076,6 +6082,7 @@ statickksmg.com
 statuslarkoffice.com
 stcn.com
 stdaily.com
+stepfun.com
 stkfanli.com
 sto-express.com
 stockstar.com
@@ -6543,6 +6550,7 @@ unionpaysecure.com
 unisdigital.com
 unisemicon.com
 unisoc.com
+unisound.com
 unispc.com
 uniswdc.com
 uoko.com
@@ -6954,6 +6962,7 @@ ad.intl.xiaomi.com
 data.mistat.intl.xiaomi.com
 a.market.xiaomi.com
 global.market.xiaomi.com
+mimo.xiaomi.com
 data.mistat.xiaomi.com
 stats.music.xiaomi.com
 data.mistat.rus.xiaomi.com
