@@ -693,6 +693,7 @@ payload:
   - '+.redditspace.com'
   - '+.redditstatic.com'
   - '+.redditstatus.com'
+  - '+.reddituploads.com'
   - '+.redhat.com'
   - '+.registerhulu.com'
   - '+.renchead.com'

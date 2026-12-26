@@ -144,13 +144,9 @@ primevideo.com
 seattlespheres.com
 serving-sys.com
 siege-amazon.com
-static.siege-amazon.com
 ssl-images-amazon.com
 images-cn.ssl-images-amazon.com
 images-cn-8.ssl-images-amazon.com
-images-eu.ssl-images-amazon.com
-images-fe.ssl-images-amazon.com
-images-na.ssl-images-amazon.com
 thinkboxsoftware.com
 wfm.com
 wholefoods.com
@@ -200,11 +196,6 @@ amzndns.net
 amzndns-cn.net
 awseducate.net
 cloudfront.net
-d1v5ir2lpwr8os.cloudfront.net
-d22qjgkvxw22r6.cloudfront.net
-d25xi40x97liuc.cloudfront.net
-d27xxe7juh1us6.cloudfront.net
-dmqdd6hw24ucf.cloudfront.net
 cloudfront-cn.net
 pv-cdn.net
 amazon.com.ng
@@ -232,7 +223,6 @@ amazonaws.tv
 primevideo.tv
 aboutamazon.co.uk
 amazon.co.uk
-msh.amazon.co.uk
 amazonaws.co.uk
 amzndns.co.uk
 kindle.co.uk

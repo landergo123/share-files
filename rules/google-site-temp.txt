@@ -253,6 +253,7 @@ alkalimakersuite-pa.clients.google.com
 c.android.clients.google.com
 appsgenaiserver-pa.clients.google.com
 geminiweb-pa.clients.google.com
+alkalimakersuiteapplets.pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients.google.com
 clients1.google.com
 aicode.clients6.google.com
@@ -260,6 +261,7 @@ alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 appsgenaiserver-pa.clients6.google.com
 geminiweb-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 dl.google.com
 fcmatch.google.com
@@ -326,19 +328,8 @@ cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 crashlyticsreports-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
-firebase.googleapis.com
-firebaseappcheck.googleapis.com
-firebaseappdistribution.googleapis.com
-firebaseapptesters.googleapis.com
-firebasedynamiclinks.googleapis.com
-firebasedynamiclinks-ipv4.googleapis.com
-firebasedynamiclinks-ipv6.googleapis.com
-firebaseinappmessaging.googleapis.com
-firebaseinstallations.googleapis.com
 firebaselogging.googleapis.com
 firebaselogging-pa.googleapis.com
-firebaseperusertopics-pa.googleapis.com
-firebaseremoteconfig.googleapis.com
 fontfiles.googleapis.com
 fonts.googleapis.com
 geller-pa.googleapis.com
@@ -572,6 +563,7 @@ weltweitwachsen.de
 youtube.de
 zukunftswerkstatt.de
 dev
+ai.dev
 bdn.dev
 redirector.bdn.dev
 chromeos.dev

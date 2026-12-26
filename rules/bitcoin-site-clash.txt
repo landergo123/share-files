@@ -20,6 +20,7 @@ payload:
   - '+.binance.com'
   - '+.binanceapi.com'
   - '+.binancecnt.com'
+  - '+.binancefuture.com'
   - '+.binancezh.com'
   - '+.bitget.com'
   - '+.blockchain.com'
